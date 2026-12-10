@@ -29,7 +29,7 @@ conda env update -f environment.yml --prune
 
 ### 3. Run the project
 
-The implementation of our project lies under `lunder_cancer_prediction_walkthrough.ipynb` of which includes the ocomplete workflow. 
+The implementation of our project lies under `lunder_cancer_prediction_walkthrough_final.ipynb` of which includes the complete workflow. 
 
 ### Data
 Lung cancer prediction dataset: [link](https://www.kaggle.com/datasets/thedevastator/cancer-patients-and-air-pollution-a-new-link)
